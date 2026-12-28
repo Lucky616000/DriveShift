@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215" height="62" viewBox="0 0 215 62" role="img" aria-labelledby="name">
+  <title id="name">Скачать DriveShift.zip для ручной установки</title>
+  <rect x=".5" y=".5" width="214" height="61" rx="14" fill="#102535" stroke="#406378"/>
+  <g stroke="#62f3cb" stroke-width="1.8" stroke-linejoin="round" fill="none">
+    <path d="M22 18h13l6 6v18a2 2 0 0 1-2 2H22a2 2 0 0 1-2-2V20a2 2 0 0 1 2-2Z"/>
+    <path d="M35 18v6h6M29 34v5h4v-5z"/>
+    <path d="M28 22h3m0 3h3m-6 3h3m0 3h3" stroke-width="2.8"/>
+  </g>
+  <g font-family="Segoe UI,Arial,DejaVu Sans,sans-serif">
+    <text x="57" y="28" fill="#f3fbff" font-size="17" font-weight="700">Скачать ZIP</text>
+    <text x="57" y="46" fill="#c6dae7" font-size="12" font-weight="500">Ручная установка</text>
+  </g>
+</svg>

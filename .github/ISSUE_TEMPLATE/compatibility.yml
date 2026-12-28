@@ -1,0 +1,43 @@
+name: Поддержка карты или автомобиля
+description: Предложите стороннюю карту или машину для проверки совместимости с DriveShift.
+title: "[Совместимость] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Добавьте название мода в заголовок. Заявка будет открытой. Используйте только публичные ссылки на страницы авторов. Не прикладывайте архивы, личные данные или ссылки с ключами доступа.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Что хотите добавить?
+      options:
+        - Карту
+        - Автомобиль
+    validations:
+      required: true
+  - type: input
+    id: addon
+    attributes:
+      label: Название и версия карты или автомобиля
+      description: Для автомобиля укажите также нужную комплектацию, для карты — район или точку появления.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Страница мода у автора
+      description: Если есть открытая страница мода на сайте BeamNG или у разработчика, оставьте ссылку на неё.
+      placeholder: "https://www.beamng.com/resources/…"
+  - type: input
+    id: versions
+    attributes:
+      label: Версии BeamNG.drive и DriveShift
+      placeholder: Например, BeamNG.drive 0.41 и DriveShift 1.0.3
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Что вы хотите делать в игре?
+      description: Расскажите, какая функция нужна и что происходит сейчас, если вы уже её пробовали.
+      placeholder: Например, хочу работать в такси на новом универсале. Телефон показывает только одно место, хотя задний ряд свободен.
+    validations:
+      required: true
